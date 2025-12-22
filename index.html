@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spiti & Suraj - Wedding Invitation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Fireworks Container -->
+    <div id="fireworks-container" class="fireworks-container"></div>
+    
+    <!-- Flower Petals Container -->
+    <div id="flower-petals-container" class="flower-petals-container"></div>
+
+    <!-- Hero Section with Couple Names -->
+    <section class="hero" id="hero">
+        <div class="hero-image-container">
+            <video autoplay muted loop class="hero-video">
+                <source src="images/weddinginvitevideo.MP4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="hero-content">
+            <div class="decorative-top">✦</div>
+            <h1 class="couple-names fade-in">
+                <span class="name-spiti">Spiti</span>
+                <span class="ampersand">&</span>
+                <span class="name-suraj">Suraj</span>
+            </h1>
+            <p class="wedding-tagline fade-in-delayed">We are getting married!</p>
+            <div class="decorative-bottom">✦</div>
+        </div>
+    </section>
+
+    <!-- Countdown Timer -->
+    <section class="countdown-section">
+        <div class="countdown-container">
+            <h2 class="countdown-title">The Big Day Approaches</h2>
+            <div class="countdown" id="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-value" id="days">0</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="hours">0</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="minutes">0</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="seconds">0</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Schedule Section -->
+    <section class="events-section">
+        <div class="events-container">
+            <h2 class="section-title">Celebration Details</h2>
+            <div class="events-grid">
+                <!-- Cocktail Night - Groom Side -->
+                <div class="event-card fade-in">
+                    <div class="event-image-wrapper">
+                        <img src="images/groomcocktail.PNG" alt="Cocktail Night" class="event-image">
+                    </div>
+                    <div class="event-content">
+                        <div class="event-icon">🍹</div>
+                        <h3 class="event-title">Cocktail Night</h3>
+                        <p class="event-subtitle">Groom's Side</p>
+                        <div class="event-details">
+                            <div class="detail">
+                                <span class="detail-label">📅 Date</span>
+                                <span class="detail-value">20th February</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">🕐 Time</span>
+                                <span class="detail-value">8:00 PM onwards</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">📍 Venue</span>
+                                <span class="detail-value">Sood Bhawan, Panchkula</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Haldi Ceremony -->
+                <div class="event-card fade-in">
+                    <div class="event-image-wrapper">
+                        <img src="images/sjhaldi.JPG" alt="Haldi Ceremony" class="event-image">
+                    </div>
+                    <div class="event-content">
+                        <div class="event-icon">💛</div>
+                        <h3 class="event-title">Haldi Ceremony</h3>
+                        <p class="event-subtitle">The Golden Blessing</p>
+                        <div class="event-details">
+                            <div class="detail">
+                                <span class="detail-label">📅 Date</span>
+                                <span class="detail-value">21st February</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">🕐 Time</span>
+                                <span class="detail-value">10:00 AM</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">📍 Venue</span>
+                                <span class="detail-value">Sood Bhawan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wedding Ceremony -->
+                <div class="event-card featured fade-in">
+                    <div class="event-image-wrapper">
+                        <img src="images/mainwedding.PNG" alt="Wedding Ceremony" class="event-image">
+                    </div>
+                    <div class="event-content">
+                        <div class="event-icon">💍</div>
+                        <h3 class="event-title">The Wedding</h3>
+                        <p class="event-subtitle">The Vows & Forever</p>
+                        <div class="event-details">
+                            <div class="detail">
+                                <span class="detail-label">📅 Date</span>
+                                <span class="detail-value">21st February</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">🕐 Time</span>
+                                <span class="detail-value">8:00 PM</span>
+                            </div>
+                            <div class="detail">
+                                <span class="detail-label">📍 Venue</span>
+                                <span class="detail-value">Sekhon Banquet, Zirakpur</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RSVP Section -->
+    <section class="rsvp-section">
+        <div class="rsvp-container">
+            <h2 class="section-title rsvp-title">Kindly RSVP</h2>
+            <p class="rsvp-subtitle">Your presence is requested and warmly welcomed</p>
+            
+            <!-- Option 1: Button to Google Form Link -->
+            <div class="rsvp-button-container">
+                <p class="rsvp-instruction">Please click below to confirm your attendance</p>
+                <a href="https://forms.gle/L7T568aJ61pDAe7D8" target="_blank" class="rsvp-link-button">
+                    Open RSVP Form
+                </a>
+                <p class="rsvp-note">You'll be taken to our secure Google Form to provide your details</p>
+            </div>
+
+            <div class="rsvp-message" id="rsvpMessage"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-text">With love and gratitude,</p>
+            <p class="footer-names">Spiti & Suraj</p>
+            <p class="footer-date">February 21st, 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
